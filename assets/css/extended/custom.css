@@ -1,0 +1,10 @@
+/* 首页正文调小字号 */
+.post-content {
+  font-size: 0.95rem;
+}
+
+/* 文章列表标题调小（第一篇是 first-entry，其余是 post-entry） */
+.first-entry .entry-header h2,
+.post-entry .entry-header h2 {
+  font-size: 1.2rem;
+}
